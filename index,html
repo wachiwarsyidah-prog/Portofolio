@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Saya</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff4da6, #800080);
+      color: #fff;
+      padding: 20px 50px;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffd6f5;
+    }
+
+    .hero {
+      height: 100vh;
+      background: linear-gradient(135deg, #ffb3d9, #d580ff);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      padding-top: 100px;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      color: #800080;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #333;
+      max-width: 600px;
+    }
+
+    section {
+      padding: 80px 50px;
+    }
+
+    .about, .portfolio, .contact {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .about h2, .portfolio h2, .contact h2 {
+      color: #800080;
+      margin-bottom: 20px;
+      font-size: 28px;
+      text-align: center;
+    }
+
+    .about p {
+      text-align: center;
+      font-size: 18px;
+      color: #444;
+    }
+
+    .portfolio-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .portfolio-item {
+      background: #ffe6f2;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .portfolio-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact input, .contact textarea {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    .contact button {
+      padding: 12px;
+      background: linear-gradient(135deg, #ff4da6, #800080);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact button:hover {
+      background: linear-gradient(135deg, #ff66b3, #a64ca6);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #800080;
+      color: #fff;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Portofolio Saya</h1>
+    <nav>
+      <ul>
+        <li><a href="#hero">Beranda</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#portfolio">Portofolio</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <h2>Halo, Saya Operator Yayasan & Guru Literasi</h2>
+    <p>Saya juga seorang penjahit baju adat, pegiat literasi, serta pengelola TBM. Mari berkolaborasi untuk mencerdaskan generasi!</p>
+  </section>
+
+  <section class="about" id="about">
+    <h2>Tentang Saya</h2>
+    <p>Sebagai operator yayasan dan guru, saya berdedikasi dalam dunia pendidikan dan literasi masyarakat. Selain itu, saya juga aktif menjahit baju adat sebagai bentuk pelestarian budaya lokal.</p>
+  </section>
+
+  <section class="portfolio" id="portfolio">
+    <h2>Portofolio</h2>
+    <div class="portfolio-items">
+      <div class="portfolio-item">
+        <h3>Guru & Literasi</h3>
+        <p>Kegiatan mendampingi anak-anak membaca dan belajar di TBM.</p>
+      </div>
+      <div class="portfolio-item">
+        <h3>Operator Yayasan</h3>
+        <p>Pengelolaan administrasi dan kegiatan yayasan.</p>
+      </div>
+      <div class="portfolio-item">
+        <h3>Penjahit Baju Adat</h3>
+        <p>Karya menjahit baju adat tradisional untuk pelestarian budaya.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Kontak Saya</h2>
+    <form>
+      <input type="text" placeholder="Nama" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Pesan" rows="5" required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Portofolio Saya | Dibuat dengan ❤ warna Pink & Ungu</p>
+  </footer>
+
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
